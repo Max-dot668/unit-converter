@@ -2,6 +2,7 @@ body {
     margin: 0;
     text-align: center;
     font-family: 'Inter', sans-serif;
+    background-color: #F4F4F4;
 }
 
 .header {
@@ -12,7 +13,7 @@ body {
 }
 
 #title {
-    font-weight: 800px;
+    font-weight: 800;
     font-size: 38px;
 }
 
@@ -23,25 +24,41 @@ body {
     align-items: center;
 }
 
-#value {
+#input-el {
     border: 2px solid #B295FF;
     background-color: #6943FF;
     width: 117px;
     height: 83px;
     border-radius: 5px;
-    font-weight: 800px;
+    font-weight: 800;
     font-size: 58px;
     text-align: center;
     color: #FFFFFF;
 }
 
-#convert-btn {
+#submit-btn {
     width: 117px;
     height: 42px;
     margin-top: 20px;
     border-radius: 5px;
     background-color: #FFFFFF;
     border: transparent;
-    font-weight: 500px;
+    font-weight: 500;
     font-size: 16px;
+    margin-bottom: 24px;
+}
+
+#container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 10px;
+}
+
+#length-el, #volume-el, #mass-el {
+    background-color: #FFFFFF;
+    width: 500px;
+    height: 108.57px;
+    margin-top: 30px;
 }
